@@ -1,0 +1,273 @@
+import type { QuizQuestion } from '@/lib/types';
+
+export const presetQuestions: QuizQuestion[] = [
+  // === 人格维度 ===
+  {
+    id: 'p1',
+    type: 'text-choice',
+    question: '如果把你比作一种天气，你觉得你更像是？',
+    options: [
+      { label: '烈日骄阳', value: 'sun', emoji: '☀️' },
+      { label: '温柔晚风', value: 'breeze', emoji: '🌬️' },
+      { label: '忽晴忽雨', value: 'unstable', emoji: '🌦️' },
+      { label: '深沉迷雾', value: 'fog', emoji: '🌫️' },
+    ],
+    dimension: 'personality',
+    tags: ['introvert', 'extrovert', 'moody', 'mysterious'],
+    isDynamic: false,
+  },
+  {
+    id: 'p2',
+    type: 'visual-choice',
+    question: '凭直觉选一个最能代表你内心的颜色',
+    options: [
+      { label: '深红', value: 'deep-red', emoji: '🔴' },
+      { label: '藏蓝', value: 'navy', emoji: '🔵' },
+      { label: '翠绿', value: 'emerald', emoji: '🟢' },
+      { label: '暗紫', value: 'purple', emoji: '🟣' },
+      { label: '金黄', value: 'gold', emoji: '🟡' },
+      { label: '纯黑', value: 'black', emoji: '⚫' },
+    ],
+    dimension: 'personality',
+    tags: ['artistic', 'mysterious', 'romantic', 'introvert'],
+    isDynamic: false,
+  },
+  {
+    id: 'p3',
+    type: 'binary',
+    question: '周五下班/下课后，你更想？',
+    options: [
+      { label: '约上三五好友出去嗨', value: 'social', emoji: '🎉' },
+      { label: '回家瘫沙发刷剧看书', value: 'home', emoji: '🛋️' },
+    ],
+    dimension: 'social',
+    tags: ['introvert', 'extrovert'],
+    isDynamic: false,
+  },
+  {
+    id: 'p4',
+    type: 'scenario',
+    question: '如果有天你突然中了 500 万，第一件事你会？',
+    options: [
+      { label: '立刻辞职，环游世界', value: 'travel', emoji: '✈️' },
+      { label: '低调存银行，继续摸鱼', value: 'save', emoji: '💰' },
+      { label: '给爸妈买套房', value: 'family', emoji: '🏠' },
+      { label: '先发个朋友圈再说', value: 'social-media', emoji: '📱' },
+    ],
+    dimension: 'personality',
+    tags: ['adventurous', 'cautious', 'family-oriented', 'extrovert'],
+    isDynamic: false,
+  },
+
+  // === 情感维度 ===
+  {
+    id: 'l1',
+    type: 'scenario',
+    question: '地铁上看到心动的 TA，你会？',
+    options: [
+      { label: '偷偷多看几眼', value: 'peek', emoji: '👀' },
+      { label: '直接上前搭话', value: 'approach', emoji: '💬' },
+      { label: '假装没看见但心跳加速', value: 'pretend', emoji: '💓' },
+      { label: '赶紧打开手机当没看到', value: 'phone', emoji: '📱' },
+    ],
+    dimension: 'love',
+    tags: ['shy', 'confident', 'romantic', 'introvert'],
+    isDynamic: false,
+  },
+  {
+    id: 'l2',
+    type: 'text-choice',
+    question: '你觉得理想的爱情更像？',
+    options: [
+      { label: '烈酒 —— 炽热上头', value: 'passion', emoji: '🥃' },
+      { label: '温茶 —— 细水长流', value: 'steady', emoji: '🍵' },
+      { label: '气泡水 —— 充满惊喜', value: 'surprise', emoji: '🫧' },
+      { label: '白开水 —— 平淡是真', value: 'plain', emoji: '💧' },
+    ],
+    dimension: 'love',
+    tags: ['passionate', 'romantic', 'steady', 'pragmatic'],
+    isDynamic: false,
+  },
+  {
+    id: 'l3',
+    type: 'binary',
+    question: '你更相信一见钟情还是日久生情？',
+    options: [
+      { label: '一见钟情！一眼万年那种', value: 'first-sight', emoji: '✨' },
+      { label: '日久生情，慢慢来比较稳', value: 'slow-burn', emoji: '🕰️' },
+    ],
+    dimension: 'love',
+    tags: ['romantic', 'idealistic', 'cautious', 'pragmatic'],
+    isDynamic: false,
+  },
+
+  // === 事业/学业维度 ===
+  {
+    id: 'c1',
+    type: 'binary',
+    question: '面对一个重要但困难的挑战，你更倾向于？',
+    options: [
+      { label: '莽就完了，干中学', value: 'action', emoji: '⚡' },
+      { label: '先做足功课，再稳步推进', value: 'plan', emoji: '📋' },
+    ],
+    dimension: 'career',
+    tags: ['impulsive', 'cautious', 'ambitious'],
+    isDynamic: false,
+  },
+  {
+    id: 'c2',
+    type: 'text-choice',
+    question: '如果上班/上课是一种动物，你希望它是？',
+    options: [
+      { label: '鹰 —— 俯视全局，看得远', value: 'eagle', emoji: '🦅' },
+      { label: '蚂蚁 —— 团队协作，各司其职', value: 'ant', emoji: '🐜' },
+      { label: '猫 —— 独立自由，偶尔躺平', value: 'cat', emoji: '🐱' },
+      { label: '马 —— 一路奔跑，不断进步', value: 'horse', emoji: '🐴' },
+    ],
+    dimension: 'career',
+    tags: ['ambitious', 'team-player', 'independent', 'driven'],
+    isDynamic: false,
+  },
+  {
+    id: 'c3',
+    type: 'scenario',
+    question: '老板/老师突然点名让你发言，你的反应是？',
+    options: [
+      { label: '淡定开口，出口成章', value: 'confident', emoji: '😎' },
+      { label: '心里慌得一批但表面稳如老狗', value: 'panic-quiet', emoji: '😰' },
+      { label: '大脑一片空白，当场社死', value: 'blank', emoji: '🤯' },
+      { label: '早就准备好了，就等这一刻', value: 'ready', emoji: '💪' },
+    ],
+    dimension: 'career',
+    tags: ['confident', 'shy', 'anxious', 'prepared'],
+    isDynamic: false,
+  },
+
+  // === 情绪/心情维度 ===
+  {
+    id: 'm1',
+    type: 'visual-choice',
+    question: '选一个你现在最想待的地方',
+    options: [
+      { label: '海边落日', value: 'beach', emoji: '🌅' },
+      { label: '山间森林', value: 'forest', emoji: '🌲' },
+      { label: '城市天台', value: 'rooftop', emoji: '🌃' },
+      { label: '安静书房', value: 'study', emoji: '📚' },
+      { label: '热闹夜市', value: 'market', emoji: '🏮' },
+    ],
+    dimension: 'mood',
+    tags: ['peaceful', 'adventurous', 'urban', 'introvert', 'extrovert'],
+    isDynamic: false,
+  },
+  {
+    id: 'm2',
+    type: 'text-choice',
+    question: '最近的心情 BGM 是什么风格？',
+    options: [
+      { label: 'emo 伤感治愈', value: 'emo', emoji: '🎵' },
+      { label: '燃起来了！热血番 OP', value: 'hype', emoji: '🔥' },
+      { label: 'chill 慵懒 jazz', value: 'chill', emoji: '🎷' },
+      { label: '没有在听歌，在听播客', value: 'podcast', emoji: '🎧' },
+    ],
+    dimension: 'mood',
+    tags: ['emotional', 'energetic', 'relaxed', 'thoughtful'],
+    isDynamic: false,
+  },
+
+  // === 社交维度 ===
+  {
+    id: 's1',
+    type: 'binary',
+    question: '你在朋友圈/社交平台通常扮演什么角色？',
+    options: [
+      { label: '活跃发帖人，分享欲爆棚', value: 'poster', emoji: '📝' },
+      { label: '默默点赞选手，潜水流', value: 'lurker', emoji: '👍' },
+    ],
+    dimension: 'social',
+    tags: ['extrovert', 'introvert'],
+    isDynamic: false,
+  },
+  {
+    id: 's2',
+    type: 'scenario',
+    question: '一群朋友聚会时，你通常是？',
+    options: [
+      { label: '气氛组担当，全场最嗨', value: 'life-of-party', emoji: '🎤' },
+      { label: '默默吃瓜，看别人表演', value: 'observer', emoji: '🍉' },
+      { label: '组织者，掌控全局', value: 'organizer', emoji: '📅' },
+      { label: '角落里和最好的朋友聊天', value: 'corner', emoji: '🤝' },
+    ],
+    dimension: 'social',
+    tags: ['extrovert', 'introvert', 'leader', 'loyal'],
+    isDynamic: false,
+  },
+
+  // === 更多趣味题 ===
+  {
+    id: 'p5',
+    type: 'binary',
+    question: '你的手机相册里更多的是？',
+    options: [
+      { label: '自拍和与朋友的合照', value: 'selfies', emoji: '🤳' },
+      { label: '风景、美食和猫猫', value: 'scenery', emoji: '🏞️' },
+    ],
+    dimension: 'personality',
+    tags: ['extrovert', 'introvert', 'artistic'],
+    isDynamic: false,
+  },
+  {
+    id: 'm3',
+    type: 'text-choice',
+    question: '如果今晚可以做一个梦，你想梦见？',
+    options: [
+      { label: '和偶像谈恋爱', value: 'celebrity', emoji: '💕' },
+      { label: '回到过去改变一件事', value: 'past', emoji: '⏪' },
+      { label: '飞在空中俯瞰世界', value: 'flying', emoji: '🦸' },
+      { label: '暴富，数钱数到手抽筋', value: 'rich', emoji: '💸' },
+    ],
+    dimension: 'mood',
+    tags: ['romantic', 'regretful', 'adventurous', 'ambitious'],
+    isDynamic: false,
+  },
+  {
+    id: 'l4',
+    type: 'visual-choice',
+    question: '选一个你理想中的约会场景',
+    options: [
+      { label: '星空下的野餐', value: 'stargazing', emoji: '🌟' },
+      { label: '复古电影院的午夜场', value: 'cinema', emoji: '🎬' },
+      { label: '游乐园的过山车', value: 'amusement', emoji: '🎢' },
+      { label: '安静的咖啡店角落', value: 'cafe', emoji: '☕' },
+      { label: '说走就走的公路旅行', value: 'roadtrip', emoji: '🚗' },
+    ],
+    dimension: 'love',
+    tags: ['romantic', 'adventurous', 'introvert', 'spontaneous'],
+    isDynamic: false,
+  },
+  {
+    id: 'p6',
+    type: 'scenario',
+    question: '有人说你长得像你最喜欢的那类人，你的反应是？',
+    options: [
+      { label: '真的吗？！开心到飞起', value: 'happy', emoji: '🥰' },
+      { label: 'emmm 你在夸我还是损我', value: 'skeptical', emoji: '🤔' },
+      { label: '你说得对，我知道', value: 'confident', emoji: '😏' },
+      { label: '脸红了不知道说什么', value: 'shy', emoji: '😳' },
+    ],
+    dimension: 'personality',
+    tags: ['confident', 'shy', 'skeptical', 'happy'],
+    isDynamic: false,
+  },
+  {
+    id: 'm4',
+    type: 'binary',
+    question: '更在意"得不到"还是"已失去"？',
+    options: [
+      { label: '得不到的永远在骚动', value: 'unfulfilled', emoji: '🌙' },
+      { label: '失去后才懂得珍惜', value: 'lost', emoji: '💔' },
+    ],
+    dimension: 'mood',
+    tags: ['emotional', 'regretful', 'ambitious'],
+    isDynamic: false,
+  },
+];
